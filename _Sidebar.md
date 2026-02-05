@@ -1,4 +1,9 @@
 <details>
+<summary><strong>업무 규칙</strong></summary>
+* [[IGRUS 웹 사이트 개발팀 업무 규칙]]
+</details>
+
+<details>
 <summary><strong>QA 리스트</strong></summary>
 
 * [[2026-겨울방학 1차 스프린트 QA 리스트]]
