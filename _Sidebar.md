@@ -1,5 +1,6 @@
 <details>
 <summary><strong>업무 규칙</strong></summary>
+
 * [[IGRUS 웹 사이트 개발팀 업무 규칙]]
 </details>
 
