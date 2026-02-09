@@ -9,3 +9,9 @@
 
 * [[2026-겨울방학 1차 스프린트 QA 리스트]]
 </details>
+
+<details>
+<summary>장기 TO DO</summary>
+
+* [[도입 목표 기술]]
+</details>
