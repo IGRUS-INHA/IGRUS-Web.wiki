@@ -15,3 +15,9 @@
 
 * [[기술 도입 목표]]
 </details>
+
+<details>
+<summary><strong>Study Note</strong></summary>
+
+* [[QA/Testing 관련 용어 정리]]
+</details>
