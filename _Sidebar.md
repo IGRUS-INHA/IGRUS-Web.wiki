@@ -11,7 +11,7 @@
 </details>
 
 <details>
-<summary>장기 TO DO</summary>
+<summary>장기 To Do</summary>
 
 * [[도입 목표 기술]]
 </details>
