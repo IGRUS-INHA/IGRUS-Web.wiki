@@ -21,3 +21,9 @@
 
 * [[QA/Testing 관련 용어 정리]]
 </details>
+
+<details>
+<summary><strong>스프린트 회고</strong></summary>
+
+* [[2026-겨울방학 1차 스프린트 회고]]
+</details>
