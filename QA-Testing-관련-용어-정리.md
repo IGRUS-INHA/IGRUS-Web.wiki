@@ -78,3 +78,54 @@
 ### 설명
 - 주문/예약/알림처럼 상태를 가진 도메인은 FSM으로 모델링할 수 있습니다.
 - 테스트는 가능 전이뿐 아니라 금지 전이(Invalid Transition)를 확실히 검증하는 게 핵심입니다.
+
+## 7. 권한/보안 정책
+### 용어
+- 인증(Authentication) vs 인가/권한부여(Authorization)
+- RBAC(Role-Based Access Control)
+- ABAC(Attribute-Based Access Control)
+- 최소 권한 원칙(Principle of Least Privilege)
+- 위협 모델링(Threat Modeling)
+- OWASP Top 10(참고 프레임)
+
+### 설명
+- 인증은 “누구냐”, 인가는 “무엇을 할 수 있냐”입니다.
+- 역할 중심이면 RBAC, 리소스 소유자/속성 기반이면 ABAC가 자주 쓰입니다.
+- 권한 정책은 제품/조직 결정이 커서 AI가 임의로 정하면 위험합니다.
+
+## 8. 관측 가능성
+### 용어
+- 관측 가능성(Observability)
+- 텔레메트리(Telemetry): 로그/메트릭/트레이스
+- 분산 추적(Distributed Tracing)
+- 감사 로그(Audit Log)
+- 알림(Alerting) / 인시던트 대응(Incident Response)
+
+### 설명
+- "문제가 생겼을 때 원인을 찾아낼 수 있는가"가 관측 가능성입니다.
+- 테스트 관점에선 "실패했을 때 필요한 정보가 남는가(로그/추적ID 등)"도 검증 대상이 됩니다.
+
+## 9. 테스트 전략
+### 용어
+- 테스트 피라미드(Test Pyramid)
+- 테스트 레벨(Test Levels): Unit / Integration / System(E2E)
+- 테스트 더블(Test Doubles): Mock, Stub, Fake, Spy
+- 회귀 테스트(Regression Testing)
+- 계약 테스트(Contract Testing)
+
+### 설명
+- 어떤 레벨에서 무엇을 검증할지, 비율을 어떻게 가져갈지를 정하는 전략입니다.
+- 특히 외부 의존성은 통합 테스트에서 전부 실제로 붙이면 불안정해지므로, 테스트 더블 전략을 사람이 정하는 경우가 많습니다.
+
+## 10. 테스트 효과 검증(메타 검증)
+### 용어
+- 뮤테이션 테스트(Mutation Testing)
+- 프로퍼티 기반 테스트(Property-Based Testing)
+- 퍼징(Fuzzing)
+- 플레이키 테스트(Flaky Test)
+
+### 설명
+- 테스트가 많아도 결함을 못 잡으면 의미가 없습니다.
+- Mutation은 “테스트가 코드 변경(의도적 버그)에 반응하는지”로 테스트 품질을 측정합니다.
+- Property/Fuzz는 사람이 생각 못 한 입력 조합을 자동으로 탐색하는 기법입니다.
+
