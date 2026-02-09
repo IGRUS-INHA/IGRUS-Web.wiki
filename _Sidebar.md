@@ -13,5 +13,5 @@
 <details>
 <summary>장기 To Do</summary>
 
-* [[도입 목표 기술]]
+* [[기술 도입 목표]]
 </details>
