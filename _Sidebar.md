@@ -14,6 +14,7 @@
 <summary><strong>장기 To Do</strong></summary>
 
 * [[기술 도입 목표]]
+* [[백엔드 테스트 코드 실행 속도 최적화]]
 </details>
 
 <details>
